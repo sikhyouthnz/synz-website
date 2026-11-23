@@ -28,18 +28,20 @@ const Hero = () => (
 
     <div className="shell relative grid items-center gap-14 py-16 sm:py-20 lg:grid-cols-[1.05fr_1fr] lg:gap-16 lg:py-24">
       <div className="animate-fade-up">
-        <Link
-          href="/kirtandirectory"
+        <a
+          href="https://events.humanitix.com/synz-summer-retreat-2027-phx63gxg"
+          target="_blank"
+          rel="noopener noreferrer"
           className="group inline-flex items-center gap-2.5 rounded-full border border-line bg-white/80 py-1.5 pl-2 pr-4 text-sm text-ink-soft shadow-sm backdrop-blur transition-colors hover:border-saffron-300"
         >
           <span className="rounded-full bg-saffron-500 px-2.5 py-1 text-xs font-medium text-white">
             New
           </span>
-          <span>Kirtan Learning Directory is now available</span>
+          <span>Summer Retreat 2027 registrations are now open</span>
           <span className="transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden>
             &rarr;
           </span>
-        </Link>
+        </a>
 
         <h1 className="mt-8 font-display text-[3.25rem] leading-[0.95] tracking-tighter text-balance sm:text-7xl lg:text-[5.25rem]">
           By the youth,
