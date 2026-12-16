@@ -9,7 +9,7 @@ import {
 } from 'react-icons/ai'
 
 const socials = [
-  { href: 'https://www.instagram.com/sikhyouthnz/', label: 'Instagram', Icon: AiOutlineInstagram },
+  { href: 'https://www.instagram.com/sikhyouthnz_/', label: 'Instagram', Icon: AiOutlineInstagram },
   { href: 'https://www.facebook.com/sikhyouthnz/', label: 'Facebook', Icon: AiOutlineFacebook },
   {
     href: 'https://www.linkedin.com/company/sikh-youth-nz-cc54981/',
@@ -44,6 +44,23 @@ export default function Footer() {
               />
               <span className="link-wipe break-all">sikhyouthnz@gmail.com</span>
             </a>
+
+            <p className="mt-6">
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLScsoX--o_aTv75PerWQHGjO0zklm8I-XnsRKVqtWkrC2saKng/viewform"
+                target="_blank"
+                rel="noreferrer"
+                className="group inline-flex items-center gap-2 text-sm font-medium text-ink-soft hover:text-ink"
+              >
+                <span className="link-wipe">Subscribe to our email listing</span>
+                <span
+                  aria-hidden
+                  className="text-saffron-500 transition-transform duration-300 group-hover:translate-x-0.5"
+                >
+                  &rarr;
+                </span>
+              </a>
+            </p>
           </div>
 
           <div className="grid grid-cols-2 gap-10 sm:gap-8 lg:justify-items-end">
@@ -60,6 +77,11 @@ export default function Footer() {
                 <li>
                   <Link href="/events" className="link-wipe text-ink-soft hover:text-ink">
                     Events
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/gallery" className="link-wipe text-ink-soft hover:text-ink">
+                    Gallery
                   </Link>
                 </li>
                 <li>

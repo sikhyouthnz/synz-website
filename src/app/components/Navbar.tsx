@@ -9,6 +9,7 @@ import { useEffect, useState } from 'react'
 const links = [
   { href: '/#about', label: 'About' },
   { href: '/events', label: 'Events' },
+  { href: '/gallery', label: 'Gallery' },
   { href: '/kirtandirectory', label: 'Kirtan Learning Directory' },
   { href: '/#support', label: 'Donate' },
   { href: '/#contact', label: 'Contact' },
